@@ -1,0 +1,400 @@
+/* ==========================================================================
+   RESPONSIVE.CSS - Media Queries en Responsive Aanpassingen
+   Geschiedenis Magazine - Romeinen Editie
+   
+   Dit bestand bevat:
+   - Breakpoint definities
+   - Tablet aanpassingen (768px - 1024px)
+   - Mobiele aanpassingen (< 768px)
+   - Print styles
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Breakpoints Referentie:
+   - Desktop:  > 1024px  (basis stijlen)
+   - Tablet:   768px - 1024px
+   - Mobiel:   < 768px
+   - Klein:    < 480px
+   -------------------------------------------------------------------------- */
+
+/* ==========================================================================
+   TABLET LAYOUT (768px - 1024px)
+   ========================================================================== */
+@media screen and (max-width: 1024px) {
+    
+    /* Container padding aanpassen */
+    .container,
+    .container-wide {
+        padding-left: var(--space-md);
+        padding-right: var(--space-md);
+    }
+    
+    /* Content layout naar enkele kolom */
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Sidebar niet meer sticky */
+    .content-sidebar {
+        position: static;
+    }
+    
+    /* Feature grid aanpassen */
+    .feature-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+    }
+    
+    .feature-grid .feature-main {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+    
+    /* Footer grid naar 2 kolommen */
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* 3-kolom grid naar 2 kolommen */
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Masthead kleiner */
+    .masthead {
+        padding: var(--space-2xl) 0;
+    }
+    
+    /* Feature card minimum hoogte */
+    .feature-card {
+        min-height: 300px;
+    }
+    
+    .feature-card__title {
+        font-size: var(--text-2xl);
+    }
+}
+
+/* ==========================================================================
+   MOBIEL LAYOUT (< 768px)
+   ========================================================================== */
+@media screen and (max-width: 767px) {
+    
+    /* Basis font-size iets kleiner */
+    html {
+        font-size: 15px;
+    }
+    
+    /* --------------------------------------------------------------------------
+       Header Aanpassingen
+       -------------------------------------------------------------------------- */
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .header-branding {
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+    
+    /* Navigatie naar verticaal */
+    .nav-list {
+        flex-direction: column;
+        gap: var(--space-sm);
+        padding: var(--space-md) 0;
+    }
+    
+    .nav-link {
+        display: block;
+        padding: var(--space-sm);
+    }
+    
+    /* --------------------------------------------------------------------------
+       Masthead Aanpassingen
+       -------------------------------------------------------------------------- */
+    .masthead {
+        padding: var(--space-xl) 0;
+    }
+    
+    .masthead h1 {
+        font-size: var(--text-3xl);
+    }
+    
+    /* --------------------------------------------------------------------------
+       Grid Aanpassingen
+       -------------------------------------------------------------------------- */
+    
+    /* Alle multi-kolom grids naar single kolom */
+    .grid-2,
+    .grid-3,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .feature-grid .feature-main {
+        grid-column: span 1;
+    }
+    
+    /* Artikel grid minimum breedte aanpassen */
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* --------------------------------------------------------------------------
+       Component Aanpassingen
+       -------------------------------------------------------------------------- */
+    
+    /* Feature card */
+    .feature-card {
+        min-height: 280px;
+    }
+    
+    .feature-card__content {
+        padding: var(--space-lg);
+    }
+    
+    .feature-card__title {
+        font-size: var(--text-xl);
+    }
+    
+    /* Artikel kaarten */
+    .article-card__content {
+        padding: var(--space-md);
+    }
+    
+    .article-card__title {
+        font-size: var(--text-lg);
+    }
+    
+    /* Quote block */
+    .quote-block {
+        padding: var(--space-lg);
+    }
+    
+    .quote-block__text {
+        font-size: var(--text-xl);
+    }
+    
+    .pull-quote {
+        font-size: var(--text-2xl);
+        padding: var(--space-lg);
+    }
+    
+    /* Auteur bio */
+    .author-bio {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .author-bio__avatar {
+        margin: 0 auto;
+    }
+    
+    /* Tijdlijn */
+    .timeline {
+        padding-left: var(--space-lg);
+    }
+    
+    .timeline__item::before {
+        left: calc(-1 * var(--space-lg) - 6px);
+    }
+    
+    /* --------------------------------------------------------------------------
+       Footer Aanpassingen
+       -------------------------------------------------------------------------- */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .footer-column {
+        margin-bottom: var(--space-lg);
+    }
+    
+    /* --------------------------------------------------------------------------
+       Sectie Spacing
+       -------------------------------------------------------------------------- */
+    .section {
+        padding: var(--space-xl) 0;
+    }
+    
+    .section-header {
+        margin-bottom: var(--space-xl);
+    }
+}
+
+/* ==========================================================================
+   KLEIN MOBIEL (< 480px)
+   ========================================================================== */
+@media screen and (max-width: 479px) {
+    
+    /* Nog kleinere font-size */
+    html {
+        font-size: 14px;
+    }
+    
+    /* Containers minimale padding */
+    .container,
+    .container-wide {
+        padding-left: var(--space-sm);
+        padding-right: var(--space-sm);
+    }
+    
+    /* Masthead */
+    .masthead h1 {
+        font-size: var(--text-2xl);
+    }
+    
+    /* Buttons full width */
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Feature card nog compacter */
+    .feature-card {
+        min-height: 240px;
+    }
+    
+    /* Populaire posts widget */
+    .popular-posts__item {
+        flex-direction: column;
+    }
+    
+    .popular-posts__image {
+        width: 100%;
+        height: 150px;
+    }
+    
+    /* Galerij */
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ==========================================================================
+   GROTE SCHERMEN (> 1400px)
+   Extra ruimte benutten
+   ========================================================================== */
+@media screen and (min-width: 1400px) {
+    
+    .container-wide {
+        max-width: 1600px;
+    }
+    
+    /* Grotere spacing */
+    .section {
+        padding: var(--space-3xl) 0;
+    }
+    
+    /* Masthead groter */
+    .masthead {
+        padding: var(--space-3xl) 0;
+    }
+}
+
+/* ==========================================================================
+   PRINT STYLES
+   Optimalisatie voor afdrukken
+   ========================================================================== */
+@media print {
+    
+    /* Verberg niet-essentiële elementen */
+    .site-header,
+    .header-nav,
+    .site-footer,
+    .widget,
+    .content-sidebar,
+    .btn,
+    .newsletter-widget {
+        display: none !important;
+    }
+    
+    /* Reset achtergrondkleuren */
+    body {
+        background: white;
+        color: black;
+        font-size: 12pt;
+    }
+    
+    /* Volledige breedte content */
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Geen schaduwen of borders */
+    .article-card,
+    .widget,
+    .info-box {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    /* Links tonen URL */
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 10pt;
+        color: #666;
+    }
+    
+    /* Interne links niet tonen */
+    a[href^="#"]::after,
+    a[href^="javascript"]::after {
+        content: "";
+    }
+    
+    /* Page breaks */
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+    
+    .article-card,
+    .feature-card {
+        page-break-inside: avoid;
+    }
+    
+    /* Afbeeldingen */
+    img {
+        max-width: 100% !important;
+    }
+}
+
+/* ==========================================================================
+   REDUCED MOTION
+   Toegankelijkheid voor gebruikers die beweging willen reduceren
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+    
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ==========================================================================
+   DARK MODE (optioneel)
+   Respecteert systeem voorkeur
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+    
+    /* Uitgeschakeld standaard - uncomment om te activeren */
+    /*
+    :root {
+        --color-bg-light: #1A1A1A;
+        --color-text-primary: #FAFAFA;
+        --color-text-secondary: #B0B0B0;
+        --color-border: #333333;
+    }
+    
+    .article-card,
+    .widget,
+    .info-box {
+        background-color: #252525;
+    }
+    */
+}

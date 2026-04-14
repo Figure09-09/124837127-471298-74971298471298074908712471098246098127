@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <!-- ==========================================================================
+         HEAD SECTIE
+         Bevat metadata, CSS links en fonts
+         ========================================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Toga & Talk - Een diepgaande blik op het Romeinse Rijk, van de stichting tot de val. Ontdek de keizers, veldslagen en het dagelijks leven in het oude Rome.">
+    <meta name="keywords" content="Romeinen, Romeinse Rijk, geschiedenis, oudheid, Rome, keizers, gladiatoren">
+    <meta name="author" content="Toga & Talk">
+    
+    <title>Toga & Talk | Het Romeinse Rijk - April 2026</title>
+    
+    <!-- Google Fonts - Optioneel, kan verwijderd worden voor snellere laadtijd -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS Bestanden - Modulair opgebouwd -->
+    <link rel="stylesheet" href="css/base.css">      <!-- Reset, variabelen, typografie -->
+    <link rel="stylesheet" href="css/layout.css">    <!-- Grid, structuur, containers -->
+    <link rel="stylesheet" href="css/components.css"><!-- UI componenten -->
+    <link rel="stylesheet" href="css/responsive.css"><!-- Media queries -->
+</head>
+<body>
+    <!-- ==========================================================================
+         PAGE WRAPPER
+         Omvat de gehele pagina voor flexbox layout
+         ========================================================================== -->
+    <div class="page-wrapper">
+        
+        <!-- ======================================================================
+             SITE HEADER
+             Bevat branding en hoofdnavigatie
+             ====================================================================== -->
+        <header class="site-header">
+            <div class="container">
+                <div class="header-inner">
+                    
+                    <!-- Logo en magazinenaam -->
+                    <div class="header-branding">
+                        <span style="font-family: var(--font-accent); font-size: var(--text-2xl); color: var(--color-secondary);">
+                            TOGA & TALK
+                        </span>
+                        <span style="font-family: var(--font-accent); font-size: var(--text-sm); letter-spacing: 3px;">
+                            SINDS 2022
+                        </span>
+                    </div>
+                    
+                    <!-- Hoofdnavigatie -->
+                    <nav class="header-nav" aria-label="Hoofdnavigatie">
+                        <ul class="nav-list">
+                            <li><a href="#" class="nav-link">Home</a></li>
+                            <li><a href="#artikelen" class="nav-link">Artikelen</a></li>
+                            <li><a href="#tijdlijn" class="nav-link">Tijdlijn</a></li>
+                            <li><a href="#over" class="nav-link">Over Ons</a></li>
+                            <li><a href="#contact" class="nav-link">Contact</a></li>
+                        </ul>
+                    </nav>
+                    
+                </div>
+            </div>
+        </header>
+        
+        <!-- ======================================================================
+             MASTHEAD
+             Grote header sectie met editie informatie
+             ====================================================================== -->
+        <section class="masthead">
+            <div class="container">
+                <div class="masthead-content">
+                    <p style="font-family: var(--font-accent); text-transform: uppercase; letter-spacing: 3px; margin-bottom: var(--space-md); opacity: 0.8;">
+                        Editie April 2026 • Sinds 2022
+                    </p>
+                    <h1>Het Romeinse Rijk</h1>
+                    <p style="font-size: var(--text-xl); max-width: 600px; margin: 0 auto; opacity: 0.9;">
+                        Van een klein stadje aan de Tiber tot het machtigste rijk van de oudheid. 
+                        Ontdek de fascinerende geschiedenis van Rome.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ======================================================================
+             MAIN CONTENT
+             Primaire content area
+             ====================================================================== -->
+        <main class="main-content">
+            
+            <!-- ------------------------------------------------------------------
+                 FEATURED ARTICLES SECTION
+                 Uitgelichte artikelen in grid layout
+                 ------------------------------------------------------------------ -->
+            <section class="section" id="artikelen">
+                <div class="container">
+                    
+                    <header class="section-header">
+                        <h2 class="section-title">Uitgelichte Artikelen</h2>
+                    </header>
+                    
+                    <!-- Feature Grid: groot artikel + 2 kleinere -->
+                    <div class="feature-grid">
+                        
+                        <!-- Hoofdartikel (groot) - Gladiatorengevechten -->
+                        <article class="feature-card feature-main">
+                            <div class="feature-card__image">
+                                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80" 
+                                     alt="Het Colosseum in Rome - arena van de gladiatoren">
+                            </div>
+                            <div class="feature-card__overlay"></div>
+                            <div class="feature-card__content">
+                                <span class="feature-card__category">Entertainment</span>
+                                <h3 class="feature-card__title">
+                                    Gladiatorengevechten
+                                </h3>
+                                <p style="opacity: 0.9; margin-bottom: 0;">
+                                    Bloed, zweet en tranen in de arena. De spectaculaire wereld van 
+                                    de Romeinse gladiatoren en hun strijd om leven en dood.
+                                </p>
+                                <p style="opacity: 0.7; font-size: var(--text-sm); margin-top: var(--space-sm);">
+                                    Door Aldo
+                                </p>
+                            </div>
+                        </article>
+                        
+                        <!-- Secundair artikel 1 - De kracht van het Romeinse legion -->
+                        <article class="feature-card feature-secondary">
+                            <div class="feature-card__image">
+                                <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=600&q=80" 
+                                     alt="Romeinse legioensoldaten standbeeld">
+                            </div>
+                            <div class="feature-card__overlay"></div>
+                            <div class="feature-card__content">
+                                <span class="feature-card__category">Militair</span>
+                                <h3 class="feature-card__title" style="font-size: var(--text-xl);">
+                                    De kracht van het Romeinse legion
+                                </h3>
+                                <p style="opacity: 0.7; font-size: var(--text-sm);">Door Jonne</p>
+                            </div>
+                        </article>
+                        
+                        <!-- Secundair artikel 2 - De toga -->
+                        <article class="feature-card feature-secondary">
+                            <div class="feature-card__image">
+                                <img src="img/toga-standbeeld.jpg" alt="sorry er ging iets fout">
+                            </div>
+                            <div class="feature-card__overlay"></div>
+                            <div class="feature-card__content">
+                                <span class="feature-card__category">Mode</span>
+                                <h3 class="feature-card__title" style="font-size: var(--text-xl);">
+                                    De toga
+                                </h3>
+                                <p style="opacity: 0.7; font-size: var(--text-sm);">Door Pim</p>
+                            </div>
+                        </article>
+                        
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <!-- ------------------------------------------------------------------
+                 ARTICLE CARDS SECTION
+                 Grid van standaard artikel kaarten
+                 ------------------------------------------------------------------ -->
+            <section class="section section--alt">
+                <div class="container">
+                    
+                    <header class="section-header">
+                        <h2 class="section-title">Meer Artikelen</h2>
+                    </header>
+                    
+                    <div class="article-grid">
+                        
+                        <!-- Artikel Kaart 1 - Xanten -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Archeologie</span>
+                                <img src="img/xanten.png" 
+                                     alt="Romeinse ruïnes en archeologische opgravingen">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Xanten</h3>
+                                <p class="article-card__excerpt">
+                                    Xanten is een stad waar je de impact van de Romeinen nog kan zien! 
+                                    Meer weten? lees dan mijn tekst.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Jonne</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 2 - De 'vijf goede keizers' -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Keizers</span>
+                                <img src="img/keizers.png" 
+                                     alt="Buste van een Romeinse keizer">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">De 'vijf goede keizers'</h3>
+                                <p class="article-card__excerpt">
+                                    Nerva, Trajanus, Hadrianus, Antoninus Pius en Marcus Aurelius: 
+                                    de heersers van het gouden tijdperk.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Jonne</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 3 - Recensie -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Sociaal</span>
+                                <img src="https://images.unsplash.com/photo-1587974928442-77dc3e0dba72?w=400&q=80" 
+                                     alt="Donker Romeins interieur">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Recensie Romeinse latrines</h3>
+                                <p class="article-card__excerpt">
+                                    Romeinse latrines waren verbazingwekkend sociaal, even kletsten op de 
+                                    wc was geen probleem!
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Maxime</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 4 - Urine als wasmiddel -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Dagelijks Leven</span>
+                                <img src="img/urine.png" 
+                                     alt="Antieke Romeinse amforen">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Urine als wasmiddel</h3>
+                                <p class="article-card__excerpt">
+                                    Een ongewone maar effectieve methode: hoe de Romeinen urine 
+                                    gebruikten om hun toga's schoon te maken.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Maxime</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 5 - Fastfood en wijnbarretjes -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Eten & Drinken</span>
+                                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" 
+                                     alt="Antiek eten en drinken">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Fastfood en wijnbarretjes</h3>
+                                <p class="article-card__excerpt">
+                                    Romeinen in de MacDonald's? Nee natuurlijk niet, maar ze hadden wel snackbarren.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Maxime</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 6 - Latrines als ontmoetingsplek -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Samenleving</span>
+                                <img src="https://images.unsplash.com/photo-1555992828-ca4dbe41d294?w=400&q=80" 
+                                     alt="Romeinse baden en architectuur">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Latrines als ontmoetingsplek</h3>
+                                <p class="article-card__excerpt">
+                                    De Romeinen die roddelen op het toilet? Je leest het niet verkeerd, 
+                                    de Romeinen waren echte kletkousen.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Pim</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 7 - Vreemde eetgewoontes -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Culinair</span>
+                                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" 
+                                     alt="Uitgebreid banket met diverse gerechten">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Vreemde eetgewoontes</h3>
+                                <p class="article-card__excerpt">
+                                    Van flamingtongen tot muizen in honing: de meest bizarre 
+                                    gerechten op het menu van rijke Romeinen. Garum, de vissaus 
+                                    die overal bij moest.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Pim</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 8 - Propaganda -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Politiek</span>
+                                <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=400&q=80" 
+                                     alt="Romeinse munten met keizersbeeltenis">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Propaganda</h3>
+                                <p class="article-card__excerpt">
+                                    Deze prachtige tekst is een interview. Wil je weten wat Daniële Slootjes allemaal
+                                    weet van de Romeinse propaganda lees dan vooral verder in ons tijdschrift.
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Aldo</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Artikel Kaart 9 - Nieuwe technieken -->
+                        <article class="article-card">
+                            <div class="article-card__image">
+                                <span class="article-card__category">Technologie</span>
+                                <img src="img/aquaduct.jpg" 
+                                     alt="Romeins aquaduct">
+                            </div>
+                            <div class="article-card__content">
+                                <h3 class="article-card__title">Romeinse technieken</h3>
+                                <p class="article-card__excerpt">
+                                    Een quaduct is misschien wel een van de beste uitvindingen van de Romeinen,
+                                    Wil je meer weten over de Romeinse uitvindingen? Lees dan...
+                                </p>
+                                <div class="article-card__meta">
+                                    <span class="article-card__author">Aldo</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <!-- ------------------------------------------------------------------
+                 QUOTE SECTION
+                 Uitgelicht citaat
+                 ------------------------------------------------------------------ -->
+            <section class="section">
+                <div class="container">
+                    <blockquote class="pull-quote">
+                        "Veni, Vidi, Vici" — Ik kwam, ik zag, ik overwon.
+                        <cite style="display: block; font-size: var(--text-base); font-style: normal; color: var(--color-text-secondary); margin-top: var(--space-md);">
+                            — Julius Caesar, 47 v.Chr.
+                        </cite>
+                    </blockquote>
+                </div>
+            </section>
+            
+            <!-- ------------------------------------------------------------------
+                 TIMELINE SECTION
+                 Historische tijdlijn
+                 ------------------------------------------------------------------ -->
+            <section class="section section--alt" id="tijdlijn">
+                <div class="container">
+                    
+                    <header class="section-header">
+                        <h2 class="section-title">Tijdlijn van het Rijk</h2>
+                    </header>
+                    
+                    <div class="content-layout">
+                        <div class="content-primary">
+                            
+                            <!-- Tijdlijn component -->
+                            <div class="timeline">
+                                
+                                <div class="timeline__item">
+                                    <span class="timeline__date">753 v.Chr.</span>
+                                    <h4 class="timeline__title">Stichting van Rome</h4>
+                                    <p class="timeline__text">
+                                        Volgens de legende sticht Romulus de stad Rome op de Palatijnse Heuvel. 
+                                        Het begin van een beschaving die de wereld zou veranderen.
+                                    </p>
+                                </div>
+                                
+                                <div class="timeline__item">
+                                    <span class="timeline__date">509 v.Chr.</span>
+                                    <h4 class="timeline__title">Begin van de Republiek</h4>
+                                    <p class="timeline__text">
+                                        De laatste koning wordt verdreven. Rome wordt een republiek met gekozen 
+                                        consuls en een senaat.
+                                    </p>
+                                </div>
+                                
+                                <div class="timeline__item">
+                                    <span class="timeline__date">264-146 v.Chr.</span>
+                                    <h4 class="timeline__title">De Punische Oorlogen</h4>
+                                    <p class="timeline__text">
+                                        Rome vecht drie devasterende oorlogen tegen Carthago. Na de overwinning 
+                                        beheerst Rome de westelijke Middellandse Zee.
+                                    </p>
+                                </div>
+                                
+                                <div class="timeline__item">
+                                    <span class="timeline__date">27 v.Chr.</span>
+                                    <h4 class="timeline__title">Augustus wordt Eerste Keizer</h4>
+                                    <p class="timeline__text">
+                                        Octavianus neemt de titel Augustus aan. De Romeinse Republiek wordt 
+                                        het Romeinse Keizerrijk, en de Pax Romana begint.
+                                    </p>
+                                </div>
+                                
+                                <div class="timeline__item">
+                                    <span class="timeline__date">117 n.Chr.</span>
+                                    <h4 class="timeline__title">Grootste Territoriale Omvang</h4>
+                                    <p class="timeline__text">
+                                        Onder Keizer Trajanus bereikt het rijk zijn grootste omvang, 
+                                        van Britannia tot Mesopotamië.
+                                    </p>
+                                </div>
+                                
+                                <div class="timeline__item">
+                                    <span class="timeline__date">476 n.Chr.</span>
+                                    <h4 class="timeline__title">Val van het West-Romeinse Rijk</h4>
+                                    <p class="timeline__text">
+                                        Romulus Augustulus, de laatste West-Romeinse keizer, wordt afgezet. 
+                                        Het tijdperk van de oudheid eindigt, de middeleeuwen beginnen.
+                                    </p>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                        
+                        <!-- Sidebar -->
+                        <aside class="content-sidebar">
+                            
+                            <!-- Info Box Widget -->
+                            <div class="widget">
+                                <h3 class="widget__title">Wist je dat?</h3>
+                                <div class="info-box info-box--highlight" style="margin: 0;">
+                                    <p class="info-box__content" style="margin-bottom: 0;">
+                                        Op het hoogtepunt van zijn macht telde het Romeinse Rijk 
+                                        naar schatting 55-60 miljoen inwoners, ongeveer een kwart 
+                                        van de toenmalige wereldbevolking.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                    
+
+                            
+                        </aside>
+                        
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <!-- ------------------------------------------------------------------
+                 AUTHOR SECTION
+                 Over de auteurs
+                 ------------------------------------------------------------------ -->
+            <section class="section" id="over">
+                <div class="container">
+                    
+                    <header class="section-header">
+                        <h2 class="section-title">Onze Schrijvers</h2>
+                    </header>
+                    
+                    <div class="grid-2">
+                        
+                        <!-- Auteur 1 - Jonne -->
+                        <div class="author-bio">
+                            <div class="author-bio__avatar">
+                                <img src="img/Jonne.jpeg" 
+                                     alt="Foto van Jonne">
+                            </div>
+                            <div class="author-bio__info">
+                                <h4 class="author-bio__name">Jonne</h4>
+                                <span class="author-bio__role">Middelbare scholier</span>
+                                <p class="author-bio__text">
+                                    Schrijft over Xanten, de Romeinse legioenen en de vijf goede keizers.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Auteur 2 - Maxime -->
+                        <div class="author-bio">
+                            <div class="author-bio__avatar">
+                                <img src="img/Maxime.jpeg" 
+                                     alt="Foto van Maxime">
+                            </div>
+                            <div class="author-bio__info">
+                                <h4 class="author-bio__name">Maxime</h4>
+                                <span class="author-bio__role">Middelbare scholier</span>
+                                <p class="author-bio__text">
+                                    Onderzoekt de donkere en bizarre kanten van het Romeinse leven.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Auteur 3 - Pim -->
+                        <div class="author-bio">
+                            <div class="author-bio__avatar">
+                                <img src="img/Pim.jpeg" 
+                                     alt="Foto van Pim">
+                            </div>
+                            <div class="author-bio__info">
+                                <h4 class="author-bio__name">Pim</h4>
+                                <span class="author-bio__role">Middelbare scholier</span>
+                                <p class="author-bio__text">
+                                     Geen expert in Romeinse mode, sociale gewoontes en culinaire tradities.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Auteur 4 - Aldo -->
+                        <div class="author-bio">
+                            <div class="author-bio__avatar">
+                                <img src="img/Aldo.jpeg" 
+                                     alt="Foto van Aldo">
+                            </div>
+                            <div class="author-bio__info">
+                                <h4 class="author-bio__name">Aldo</h4>
+                                <span class="author-bio__role">Middelbare scholier</span>
+                                <p class="author-bio__text">
+                                    Focust op propaganda, technologie en de spectaculaire gladiatorengevechten.
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </section>
+            
+        </main>
+        
+        <!-- ======================================================================
+             SITE FOOTER
+             Bevat links, contact info en copyright
+             ====================================================================== -->
+        <footer class="site-footer" id="contact">
+            <div class="container">
+                
+                <div class="footer-grid">
+                    
+                    <!-- Over kolom -->
+                    <div class="footer-column">
+                        <h4 class="footer-title">Over Ons</h4>
+                        <p style="font-size: var(--text-sm); color: var(--color-text-secondary);">
+                            Toga & Talk brengt het Romeinse verleden tot leven met diepgaande 
+                            artikelen, geschreven door enthousiastelingen. Sinds 2022 de bron voor 
+                            iedereen die gefascineerd is door het oude Rome.
+                        </p>
+                    </div>
+                    
+                    <!-- Categorieën kolom -->
+                    <div class="footer-column">
+                        <h4 class="footer-title">Categorieën</h4>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">Oudheid</a>
+                            </li>
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">Middeleeuwen</a>
+                            </li>
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">Moderne Tijd</a>
+                            </li>
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">Wereldoorlogen</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Edities kolom -->
+                    <div class="footer-column">
+                        <h4 class="footer-title">Speciale Edities</h4>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">Het Romeinse Rijk</a>
+                            </li>
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">De Vikingen</a>
+                            </li>
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">Napoleon</a>
+                            </li>
+                            <li style="margin-bottom: var(--space-xs);">
+                                <a href="#" style="color: var(--color-text-secondary); font-size: var(--text-sm);">De Gouden Eeuw</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contact kolom -->
+                    <div class="footer-column">
+                        <h4 class="footer-title">Contact</h4>
+                        <address style="font-style: normal; font-size: var(--text-sm); color: var(--color-text-secondary);">
+                            <p style="margin-bottom: var(--space-xs);">Redactie Toga & Talk</p>
+                            <p style="margin-bottom: var(--space-xs);">
+                                <a href="mailto:redactie@togatalk.nl" style="color: var(--color-secondary);">
+                                    BD032616@ll.beekdallyceum.nl
+                                </a>
+                            </p>
+                        </address>
+                    </div>
+                    
+                </div>
+                
+                <!-- Footer bottom -->
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Toga & Talk. Alle rechten voorbehouden.</p>
+                </div>
+                
+            </div>
+        </footer>
+        
+    </div>
+    <!-- Einde page-wrapper -->
+    
+</body>
+</html>

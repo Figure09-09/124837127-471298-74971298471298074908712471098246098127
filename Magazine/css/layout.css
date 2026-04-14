@@ -1,0 +1,339 @@
+/* ==========================================================================
+   LAYOUT.CSS - Structuur en Grid Layout
+   Geschiedenis Magazine - Romeinen Editie
+   
+   Dit bestand bevat:
+   - Hoofdstructuur van de pagina
+   - Grid systeem voor magazine layout
+   - Header en navigatie layout
+   - Footer structuur
+   - Container en wrapper classes
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Pagina Container
+   Centrale wrapper voor alle content
+   -------------------------------------------------------------------------- */
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Algemene container - beperkt breedte en centreert content */
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--space-lg);
+    padding-right: var(--space-lg);
+}
+
+/* Brede container voor full-width secties */
+.container-wide {
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--space-lg);
+    padding-right: var(--space-lg);
+}
+
+/* --------------------------------------------------------------------------
+   Header Layout
+   Bevat logo, titel en navigatie
+   -------------------------------------------------------------------------- */
+.site-header {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    padding: var(--space-md) 0;
+    position: relative;
+}
+
+/* Header binnenste container */
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+/* Magazine header met logo en titel */
+.header-branding {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+/* Navigatie wrapper */
+.header-nav {
+    display: flex;
+    align-items: center;
+}
+
+/* Navigatie lijst */
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: var(--space-lg);
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigatie links */
+.nav-link {
+    color: var(--color-text-light);
+    font-family: var(--font-accent);
+    font-size: var(--text-sm);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: var(--space-sm) 0;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-secondary);
+    transition: width var(--transition-normal);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--color-secondary);
+    text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Magazine Masthead
+   Grote titel sectie boven de content
+   -------------------------------------------------------------------------- */
+.masthead {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: var(--color-text-light);
+    padding: var(--space-3xl) 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decoratieve achtergrond patroon */
+.masthead::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('../img/pattern-roman.svg');
+    background-repeat: repeat;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.masthead-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Masthead titel styling */
+.masthead h1 {
+    color: var(--color-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Main Content Area
+   Flexibele layout met sidebar optie
+   -------------------------------------------------------------------------- */
+.main-content {
+    flex: 1;
+    padding: var(--space-2xl) 0;
+}
+
+/* Twee-kolom layout: content + sidebar */
+.content-layout {
+    display: grid;
+    grid-template-columns: 1fr var(--sidebar-width);
+    gap: var(--space-2xl);
+    align-items: start;
+}
+
+/* Enkele kolom (full width) layout */
+.content-layout--single {
+    grid-template-columns: 1fr;
+}
+
+/* Primaire content kolom */
+.content-primary {
+    min-width: 0; /* Fix voor grid overflow */
+}
+
+/* Sidebar kolom */
+.content-sidebar {
+    position: sticky;
+    top: var(--space-lg);
+}
+
+/* --------------------------------------------------------------------------
+   Magazine Grid System
+   Flexibel grid voor artikelen en content blokken
+   -------------------------------------------------------------------------- */
+
+/* Artikel grid - automatisch responsive */
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-xl);
+}
+
+/* Feature grid - voor uitgelichte artikelen */
+.feature-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto auto;
+    gap: var(--space-lg);
+}
+
+/* Groot uitgelicht artikel */
+.feature-grid .feature-main {
+    grid-row: span 2;
+}
+
+/* Secundaire feature items */
+.feature-grid .feature-secondary {
+    /* Standaard single cell */
+}
+
+/* Drie-kolom grid */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+}
+
+/* Twee-kolom grid */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+}
+
+/* --------------------------------------------------------------------------
+   Section Dividers
+   Visuele scheiding tussen content secties
+   -------------------------------------------------------------------------- */
+.section {
+    padding: var(--space-2xl) 0;
+}
+
+.section--alt {
+    background-color: #F5F3EF;
+}
+
+.section--dark {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+}
+
+/* Sectie headers */
+.section-header {
+    text-align: center;
+    margin-bottom: var(--space-2xl);
+}
+
+.section-title {
+    font-family: var(--font-accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+    padding-bottom: var(--space-md);
+}
+
+/* Decoratieve lijn onder sectie titel */
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Footer Layout
+   -------------------------------------------------------------------------- */
+.site-footer {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    padding: var(--space-2xl) 0 var(--space-lg);
+    margin-top: auto;
+}
+
+/* Footer grid voor meerdere kolommen */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-xl);
+    margin-bottom: var(--space-xl);
+}
+
+/* Footer kolom */
+.footer-column {
+    /* Individuele footer sectie */
+}
+
+.footer-title {
+    font-family: var(--font-accent);
+    font-size: var(--text-sm);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-secondary);
+    margin-bottom: var(--space-md);
+}
+
+/* Footer bottom bar */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: var(--space-lg);
+    text-align: center;
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Utility Layout Classes
+   -------------------------------------------------------------------------- */
+
+/* Flex utilities */
+.flex {
+    display: flex;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Gap utilities */
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
